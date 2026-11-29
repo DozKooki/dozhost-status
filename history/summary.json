@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 1123,
-    "timeDay": 153,
-    "timeWeek": 262,
-    "timeMonth": 334,
-    "timeYear": 1123,
+    "time": 1120,
+    "timeDay": 259,
+    "timeWeek": 276,
+    "timeMonth": 325,
+    "timeYear": 1120,
     "dailyMinutesDown": {
       "2026-03-19": 20,
       "2026-04-03": 46
@@ -26,15 +26,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/billing.dozhost.qzz.io.ico",
     "slug": "doz-host-client-area",
     "status": "down",
-    "uptime": "97.49%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.67%",
-    "uptimeYear": "97.49%",
+    "uptime": "97.34%",
+    "uptimeDay": "59.63%",
+    "uptimeWeek": "94.23%",
+    "uptimeMonth": "98.34%",
+    "uptimeYear": "97.34%",
     "time": 1209,
-    "timeDay": 504,
-    "timeWeek": 597,
-    "timeMonth": 627,
+    "timeDay": 0,
+    "timeWeek": 612,
+    "timeMonth": 626,
     "timeYear": 1209,
     "dailyMinutesDown": {
       "2026-05-05": 194,
@@ -111,7 +111,8 @@
       "2026-10-20": 29,
       "2026-10-31": 133,
       "2026-10-30": 13,
-      "2026-11-28": 0
+      "2026-11-29": 353,
+      "2026-11-28": 229
     }
   },
   {
@@ -125,11 +126,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 701,
-    "timeDay": 185,
+    "time": 700,
+    "timeDay": 261,
     "timeWeek": 185,
-    "timeMonth": 260,
-    "timeYear": 701,
+    "timeMonth": 243,
+    "timeYear": 700,
     "dailyMinutesDown": {}
   }
 ]
